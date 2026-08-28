@@ -146,12 +146,12 @@ export const analyticsCapabilities = [
 ];
 
 export const research = {
-  problem: "[Add research problem]",
-  dataset: "[Add dataset details]",
-  methodology: "[Add methodology]",
-  approach: "[Add ML approach]",
-  evaluation: "[Add evaluation method]",
-  findings: "[Add findings]",
+  problem: "Developing an intelligent machine learning approach for early prediction of intradialytic hypotension during hemodialysis sessions.",
+  dataset: "Clinical hemodialysis session data containing patient, treatment and physiological parameters used for predictive modelling.",
+  methodology: "Data preprocessing, exploratory data analysis, feature engineering, class-imbalance handling, model training and comparative evaluation.",
+  approach: "Machine learning classification models with explainable AI techniques to identify important clinical factors associated with hypotension risk.",
+  evaluation: "Machine learning classification models with explainable AI techniques to identify important clinical factors associated with hypotension risk.",
+  findings: "Research is ongoing; model comparison and validation are being refined to determine the most reliable approach for early risk prediction.",
 };
 
 export const timeline = [
@@ -163,31 +163,30 @@ export const timeline = [
     type: "Academic",
   },
   {
-    date: "",
+    date: "1 Feb 2025 - 1 March 2025",
     title: "AI Internship — NLP Chatbot",
     org: "Codec Technologies",
     description: "Built and evaluated an NLP-based chatbot as part of an applied AI internship.",
     type: "Internship",
   },
   {
-    date: "[Add dates]",
+    date: "20 June 2024 - 20 July 2024",
     title: "Software Internship — JavaFX Application",
     org: "Epical Layouts",
     description: "Developed a desktop application using JavaFX.",
     type: "Internship",
   },
   {
-    date: "[Add date]",
+    date: "30 Nov 2025",
     title: "Certifications",
     org: "AWS Cloud Practitioner · Cisco Networking & AI Foundations · Infosys Springboard",
     description: "Foundational certifications across cloud, networking and applied AI.",
     type: "Certification",
   },
   {
-    date: "[Add date]",
-    title: "[Add hackathon / competition name]",
-    org: "[Add organizer]",
-    description: "[Add description of the competition and outcome]",
+    date: "Hackathon",
+    org: "IIT Delhi",
+    description: "Participated in an AI and Data Science hackathon, collaborating with a team to develop a technology-driven solution to a real-world problem. Contributed to problem analysis, data processing, machine learning development, and solution presentation.",
     type: "Competition",
   },
 ];
